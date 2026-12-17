@@ -16,3 +16,54 @@ span.docdetails-label, span.docdetails-sublabel {
 #content_area{
   min-height: calc(100vh - 255px);
 }
+
+.profkat-citation a {
+  overflow-wrap: anywhere;
+}
+
+#searchdetail-navigation {
+  padding-left: 0;
+  padding-right: 0;
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2rem;
+    height: 2rem;
+    padding: 0;
+    border-radius: 50%;
+  }
+}
+
+div.docdetails-infobox a.btn-primary {
+  color: $white;
+}
+
+div.docdetails-infobox a.btn-outline-secondary {
+  color: $secondary;
+
+  &:hover {
+    color: $white;
+  }
+}
+
+.indexbrowser-navbar-primary,
+.indexbrowser-navbar-secondary {
+  justify-content: center;
+  column-gap: .4rem;
+}
+
+@include media-breakpoint-down(sm) {
+  #docdetails-right,
+  #classbrowser_nav,
+  #search_nav {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+
+  .ir-start-image {
+    max-height: 200px;
+    object-fit: cover;
+  }
+}

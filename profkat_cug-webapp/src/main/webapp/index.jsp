@@ -20,10 +20,10 @@
     <div id="content_area">
       <div class="container">
         <div class="row">
-          <div class="col-4">
-            <img class="w-100" alt="Die historische Uni-Bibliothek in Göttingen" src="${WebApplicationBaseURL}images/SUB_Goettingen_Paulinerkirche.jpg" />
+          <div class="col-12 col-md-4 mb-3 mb-md-0">
+            <img class="w-100 ir-start-image" alt="Die historische Uni-Bibliothek in Göttingen" src="${WebApplicationBaseURL}images/SUB_Goettingen_Paulinerkirche.jpg" />
           </div>
-          <div class="col-8">
+          <div class="col-12 col-md-8">
             <mcr:includeWebcontent id="start" file="start.html" />    
           </div>
         </div>

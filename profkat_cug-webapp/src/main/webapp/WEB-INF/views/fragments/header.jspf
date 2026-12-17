@@ -7,7 +7,7 @@
 </div>
 <div class="container-fluid ir-nav-top">
   <div class="container d-flex flex-row-reverse justify-content-between">
-    <div class="navbar navbar-expand-lg">
+    <div class="navbar navbar-expand">
       <mcr:outputNavigation id="top" mode="top" cssClass="nav navbar-nav pull-right">
         <mcr:session var="username" info="userID" />
         <c:if test="${not (username eq 'guest')}">
@@ -48,23 +48,34 @@
   </div>
 </div>
 <div class="ir-header" style="position: relative;">
-  <div class="container d-none d-md-block mb-3">
+  <div class="container mb-2 mb-md-3">
     <div class="row">
-      <div class="col ir-logo mt-4">
+      <div class="col ir-logo d-flex align-items-center mt-2 mt-md-4">
         <img
-          style="width: 150px;float: left;"
-          src="${WebApplicationBaseURL}/images/logo_georg_august_univeritaet.png" />
-        <h1>Catalogus Universitatis Gottingensis</h1>
+          class="ir-logo-image"
+          alt="Georg-August-Universität Göttingen"
+          src="${WebApplicationBaseURL}images/logo_georg_august_univeritaet.png" />
+        <h1 class="ir-logo-title mb-0">Catalogus Universitatis Gottingensis</h1>
+        <button
+          class="navbar-toggler ir-nav-toggler d-md-none ml-auto"
+          type="button"
+          data-toggle="collapse"
+          data-target="#irNavContent"
+          aria-controls="irNavContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation">
+          <i class="fas fa-bars"></i>
+        </button>
       </div>
     </div>
   </div>
 </div>
 <div class="container ir-nav-main">
-  <div class="row d-none d-md-block">
-    <div class="col-12">
-      <mcr:outputNavigation id="main" mode="navbar" cssClass="nav nav-pills nav-justified ir-nav-main" />
+  <nav class="navbar navbar-expand-md p-0">
+    <div class="collapse navbar-collapse" id="irNavContent">
+      <mcr:outputNavigation id="main" mode="navbar" cssClass="nav nav-pills nav-justified ir-nav-main w-100" />
     </div>
-  </div>
+  </nav>
   <div class="row d-none d-md-block">
     <div class="col-12 ir-divider">
       <hr />
