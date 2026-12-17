@@ -22,14 +22,14 @@
     <div id="content_area">
       <div class="container">
         <div class="row">
-          <div id="search_nav" class="col-3">
+          <div id="search_nav" class="col-12 col-md-3">
             <c:set var="navId" value="search" />
             <c:if test="${fn:contains(it.result.mask, 'matrikel')}">
               <c:set var="navId" value="search-matrikel" />
             </c:if>
             <mcr:outputNavigation mode="side" id="${navId}" expanded="true"></mcr:outputNavigation>
           </div>
-          <div id="search_content" class="col">
+          <div id="search_content" class="col-12 col-md">
             <c:if test="${not empty it.result.mask}">
               <div class="row">
                 <div class="col">

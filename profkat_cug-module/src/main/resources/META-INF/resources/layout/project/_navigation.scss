@@ -19,6 +19,17 @@
   color: var(--white);
 }
 
+.ir-nav-top .navbar-nav {
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.ir-logo-image {
+  width: 80px;
+  margin-right: 1.5rem;
+  flex-shrink: 0;
+}
+
 .ir-nav-main .level-0{
   font-size: 20px;
   text-transform: uppercase;
@@ -81,8 +92,15 @@
 }
 
 @media (max-width: 767.98px) {
+  .ir-nav-main .level-0 {
+    flex-direction: column;
+    font-size: 1.1rem;
+  }
+
   .ir-nav-main .nav-item {
+    flex: 0 0 auto;
     width: 100%;
+    text-align: left;
   }
 
   .ir-nav-main .dropdown-menu {
@@ -124,7 +142,25 @@
 
 // Small devices (landscape phones) and below: <= 768px
 @include media-breakpoint-down(sm) {
-  // add/overwrite styles for responsive level sm and lower
+  .ir-logo-image {
+    width: 48px;
+    margin-right: .75rem;
+  }
+
+  .ir-logo-title {
+    font-size: 1.2rem;
+  }
+
+  .ir-nav-side {
+    margin-bottom: 1rem;
+    border-bottom: 1px solid $border-color;
+  }
+
+  .ir-nav-side ul.level-2 {
+    flex-direction: row !important;
+    flex-wrap: wrap;
+    margin-left: 0;
+  }
 }
 
 // Extra small devices (portrait phones): <= 576px
